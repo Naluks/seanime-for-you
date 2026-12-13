@@ -197,7 +197,7 @@ function init() {
                 + ":root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;padding:1.25rem 1.5rem 3rem;background:transparent;color:#e4e4e7;font:14px/1.4 Inter,system-ui,sans-serif}"
                 + "h1{font-size:1.6rem;margin:0 0 .25rem}.sub{color:#a1a1aa;margin-bottom:1rem}"
                 + ".bar{display:flex;gap:.6rem;margin:1rem 0;flex-wrap:wrap;align-items:center}.sp{flex:1}"
-                + "select,button{font:inherit;color:#e4e4e7;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:.5rem;padding:.35rem .7rem;cursor:pointer}button:hover{background:rgba(255,255,255,.16)}"
+                + "select,button{font:inherit;color:#fff;background:#18181b;border:1px solid rgba(255,255,255,.18);border-radius:.5rem;padding:.35rem .7rem;cursor:pointer}button:hover{background:#27272a}select option{background:#000;color:#fff}"
                 + ".grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:1rem}"
                 + ".c{position:relative}.cv{position:relative;aspect-ratio:6/8;border-radius:.6rem;overflow:hidden;background:#161616;cursor:pointer}.cv img{width:100%;height:100%;object-fit:cover;transition:transform .25s}.cv:hover img{transform:scale(1.06)}"
                 + ".pill{position:absolute;left:.4rem;top:.4rem;font-size:.7rem;font-weight:700;padding:.15rem .45rem;border-radius:.4rem;background:rgba(97,82,223,.92);color:#fff}.pill.g{background:rgba(22,163,74,.92)}.pill.o{background:rgba(217,119,6,.95)}"

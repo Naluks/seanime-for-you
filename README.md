@@ -19,3 +19,7 @@ Then reload the page (Ctrl+R) and grant the permissions.
 - storage: remembers hidden anime and the cache
 
 Note: Seanime only passes data to plugin pages while an AniList account is logged in.
+
+## Changelog
+
+- 1.0.1: Dropdowns are black with white text.

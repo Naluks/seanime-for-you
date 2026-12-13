@@ -1,7 +1,7 @@
 {
   "id": "for-you",
   "name": "For You",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "manifestURI": "https://raw.githubusercontent.com/Naluks/seanime-for-you/main/for-you.json",
   "language": "javascript",
   "type": "plugin",
@@ -16,7 +16,12 @@
   "plugin": {
     "version": "1",
     "permissions": {
-      "scopes": ["storage", "anilist", "database", "anilist-token"],
+      "scopes": [
+        "storage",
+        "anilist",
+        "database",
+        "anilist-token"
+      ],
       "allow": {}
     }
   }
