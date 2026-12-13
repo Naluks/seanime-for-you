@@ -7,7 +7,7 @@ function init() {
         const ICON = "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21s-7-4.4-9.3-9A5.4 5.4 0 0 1 12 6a5.4 5.4 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z\"/></svg>"
         const TTL = 7 * 24 * 3600 * 1000
         const TOP_LIMIT = 20
-        const GAP = 700
+        const GAP = 2000
 
         function load(key, fallback) {
             try {
@@ -202,7 +202,7 @@ function init() {
                 + ".c{position:relative}.cv{position:relative;aspect-ratio:6/8;border-radius:.6rem;overflow:hidden;background:#161616;cursor:pointer}.cv img{width:100%;height:100%;object-fit:cover;transition:transform .25s}.cv:hover img{transform:scale(1.06)}"
                 + ".pill{position:absolute;left:.4rem;top:.4rem;font-size:.7rem;font-weight:700;padding:.15rem .45rem;border-radius:.4rem;background:rgba(97,82,223,.92);color:#fff}.pill.g{background:rgba(22,163,74,.92)}.pill.o{background:rgba(217,119,6,.95)}"
                 + ".sc{position:absolute;right:.4rem;top:.4rem;font-size:.72rem;font-weight:700;padding:.12rem .4rem;border-radius:.4rem;background:rgba(0,0,0,.7)}"
-                + ".x{position:absolute;right:.4rem;bottom:.4rem;display:none;padding:.15rem .5rem;font-size:.72rem;background:rgba(0,0,0,.8)}.c:hover .x{display:block}"
+                + ".x{position:absolute;left:.4rem;right:.4rem;bottom:.4rem;z-index:3;opacity:0;transition:opacity .15s;padding:.35rem .5rem;font-size:.75rem;font-weight:600;text-align:center;background:rgba(0,0,0,.85);border-color:rgba(255,255,255,.25)}.cv:hover .x{opacity:1}.x:hover{background:#7f1d1d;border-color:#ef4444}"
                 + ".t{margin-top:.45rem;font-weight:600;color:#fff;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}.m{color:#a1a1aa;font-size:.75rem;margin-top:.1rem}.why{color:#8b8b96;font-size:.72rem;margin-top:.15rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}"
                 + ".note{padding:1.5rem 0;color:#a1a1aa}.err{color:#fca5a5}.prog{height:.3rem;background:rgba(255,255,255,.1);border-radius:9999px;overflow:hidden;margin:.5rem 0;max-width:20rem}.prog i{display:block;height:100%;background:#6152df}"
                 + "</style></head><body><h1>For You</h1><div class=\"sub\" id=\"sub\">Recommendations from AniList based on your highest rated anime. Anime already on your list are hidden.</div>"
@@ -218,8 +218,7 @@ function init() {
                 + "function pass(m){var f=document.getElementById('fmt').value,s=document.getElementById('st').value;"
                 + "if(f==='TV'&&m.format!=='TV'&&m.format!=='TV_SHORT')return false;if(f==='MOVIE'&&m.format!=='MOVIE')return false;if(f==='OVA'&&['OVA','ONA','SPECIAL'].indexOf(m.format)<0)return false;"
                 + "if(s&&m.status!==s)return false;return true;}"
-                + "function card(m){var p=ST[m.status];return '<div class=\"c\"><div class=\"cv\" data-a=\"open\" data-id=\"'+m.id+'\"><img src=\"'+esc(m.cover)+'\" alt=\"\">'+(p?'<span class=\"pill '+p[1]+'\">'+p[0]+'</span>':'')+(m.score?'<span class=\"sc\">'+m.score+'%</span>':'')+'</div>'"
-                + "+'<button class=\"x\" data-a=\"hide\" data-id=\"'+m.id+'\">Not interested</button>'"
+                + "function card(m){var p=ST[m.status];return '<div class=\"c\"><div class=\"cv\" data-a=\"open\" data-id=\"'+m.id+'\"><img src=\"'+esc(m.cover)+'\" alt=\"\">'+(p?'<span class=\"pill '+p[1]+'\">'+p[0]+'</span>':'')+(m.score?'<span class=\"sc\">'+m.score+'%</span>':'')+'<button class=\"x\" data-a=\"hide\" data-id=\"'+m.id+'\">Not interested</button></div>'"
                 + "+'<div class=\"t\" data-a=\"open\" data-id=\"'+m.id+'\">'+esc(m.title)+'</div><div class=\"m\">'+esc([m.year||'',m.format].filter(Boolean).join(' | '))+'</div>'"
                 + "+'<div class=\"why\">Because you liked '+esc(m.because.join(', '))+'</div></div>';}"
                 + "function draw(){if(!D)return;var o=document.getElementById('out'),s='';"

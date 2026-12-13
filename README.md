@@ -23,3 +23,4 @@ Note: Seanime only passes data to plugin pages while an AniList account is logge
 ## Changelog
 
 - 1.0.1: Dropdowns are black with white text.
+- 1.0.2: Not interested is a button on the card image. Slower AniList requests.
