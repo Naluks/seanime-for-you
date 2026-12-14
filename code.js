@@ -45,7 +45,7 @@ function init() {
         }
 
         function topRated() {
-            const rated = collectionEntries().filter((e) => Number(e.score) > 0 && e.status !== "DROPPED")
+            const rated = collectionEntries().filter((e) => Number(e.score) > 0 && String(e.status) !== "DROPPED")
             rated.sort((a, b) => Number(b.score) - Number(a.score))
             const best = Number(rated[0] && rated[0].score) || 0
             let cut = rated.filter((e) => Number(e.score) >= best - 15)
