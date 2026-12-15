@@ -1,7 +1,7 @@
 {
   "id": "for-you",
   "name": "For You",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "manifestURI": "https://raw.githubusercontent.com/Naluks/seanime-for-you/main/for-you.json",
   "language": "javascript",
   "type": "plugin",

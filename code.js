@@ -194,7 +194,7 @@ function init() {
 
         function html() {
             return "<!doctype html><html><head><meta charset=\"utf-8\"><style>"
-                + ":root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;padding:1.25rem 1.5rem 3rem;background:transparent;color:#e4e4e7;font:14px/1.4 Inter,system-ui,sans-serif}"
+                + ":root{color-scheme:dark}html{overflow:hidden}*{box-sizing:border-box}body{margin:0;padding:1.25rem 1.5rem 3rem;background:transparent;color:#e4e4e7;font:14px/1.4 Inter,system-ui,sans-serif}"
                 + "h1{font-size:1.6rem;margin:0 0 .25rem}.sub{color:#a1a1aa;margin-bottom:1rem}"
                 + ".bar{display:flex;gap:.6rem;margin:1rem 0;flex-wrap:wrap;align-items:center}.sp{flex:1}"
                 + "select,button{font:inherit;color:#fff;background:#18181b;border:1px solid rgba(255,255,255,.18);border-radius:.5rem;padding:.35rem .7rem;cursor:pointer}button:hover{background:#27272a}select option{background:#000;color:#fff}"

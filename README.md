@@ -58,6 +58,7 @@ For You adds its own page with anime picked for you, using AniList's community r
 
 ## Changelog
 
+- **1.0.4** - Fixed the page flickering / cards shaking on long lists (the page no longer shows its own scrollbar, which could make the layout flip back and forth).
 - **1.0.3** - Dropped anime are now really left out of the anime used for recommendations.
 - **1.0.2** - Not interested on the card, slower requests.
 - **1.0.1** - Dark dropdowns.
