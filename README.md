@@ -4,6 +4,14 @@
 
 For You adds its own page with anime picked for you, using AniList's community recommendations for your favourites.
 
+| | |
+| --- | --- |
+| **ID** | `for-you` |
+| **Author** | Naluks |
+| **Language** | Multi-language, written in JavaScript |
+| **Manifest URL** | `https://raw.githubusercontent.com/Naluks/seanime-for-you/main/for-you.json` |
+| **Website** | https://github.com/Naluks/seanime-for-you |
+
 ## Features
 
 - Takes the anime you rated highest (within 15 points of your best score, at least 8 shows) and reads AniList's recommendations for each.
